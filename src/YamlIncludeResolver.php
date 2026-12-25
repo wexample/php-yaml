@@ -186,32 +186,6 @@ class YamlIncludeResolver
     }
 
     /**
-     * Extract domain from an include reference
-     *
-     * @param string $reference Include reference
-     * @return string Domain name
-     */
-    private function extractDomain(string $reference): string
-    {
-        $parts = explode(self::DOMAIN_SEPARATOR, $reference, 2);
-
-        return $parts[0];
-    }
-
-    /**
-     * Extract key from an include reference
-     *
-     * @param string $reference Include reference
-     * @return string Key name
-     */
-    private function extractKey(string $reference): string
-    {
-        $parts = explode(self::DOMAIN_SEPARATOR, $reference, 2);
-
-        return $parts[1] ?? '';
-    }
-
-    /**
      * Resolve a collection of values by processing include references
      *
      * @param array $values Array of values (key => value)
