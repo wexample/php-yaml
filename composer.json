@@ -21,5 +21,14 @@
   },
   "require-dev": {
     "phpunit/phpunit": "^13"
-  }
+  },
+  "repositories": [
+    {
+      "type": "path",
+      "url": "../*",
+      "options": {
+        "symlink": true
+      }
+    }
+  ]
 }
