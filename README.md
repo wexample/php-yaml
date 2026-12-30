@@ -1,6 +1,6 @@
-# php_yaml
+# php-yaml
 
-Version: 4.0.2
+Version: 4.0.3
 
 A lightweight PHP library for resolving includes between YAML files
 
